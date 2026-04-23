@@ -1,4 +1,4 @@
-package javaweb_session14.config;
+package b3.config;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
@@ -19,7 +19,7 @@ public class HibernateConfig {
     public LocalSessionFactoryBean factoryBean(DataSource dataSource){
         LocalSessionFactoryBean bean = new LocalSessionFactoryBean();
         bean.setDataSource(dataSource);
-        bean.setPackagesToScan("javaweb_session14.model.entity");
+        bean.setPackagesToScan("b3.model.entity");
         Properties prop = new Properties();
         prop.put("hibernate.show_sql",env.getProperty("hibernate.show_sql"));
         prop.put("hibernate.hbm2ddl.auto",env.getProperty("hibernate.ddl-auto"));

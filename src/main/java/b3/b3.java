@@ -1,13 +1,13 @@
-package javaweb_session14;
+package b3;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringBootHibernateJoinOrmApplication {
+public class b3 {
 
     public static void main(String[] args) {
-        SpringApplication.run(SpringBootHibernateJoinOrmApplication.class, args);
+        SpringApplication.run(b3.class, args);
     }
 
 }
